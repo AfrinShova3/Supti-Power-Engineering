@@ -1,0 +1,889 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUPTI POWER ENGINEERING — Reliable Power. Reliable Performance.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="48985d7cffeacd95===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#102B46',
+        'industrial-orange': '#F28C28',
+        'on-industrial-orange': '#102B46',
+        'light-grey': '#F4F6F8',
+        'dark-charcoal': '#252B33',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#102B46',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#18324D',
+        'light-on-primary-container': '#D2E4FF',
+        'light-secondary': '#914D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F28C28',
+        'light-on-secondary-container': '#102B46',
+        'light-tertiary': '#304865',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#252B33',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E3E8F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F6F8',
+        'light-surface-container': '#E9EEF9',
+        'light-surface-container-high': '#DDE3ED',
+        'light-on-surface': '#252B33',
+        'light-on-surface-variant': '#43474D',
+        'light-outline': '#74777E',
+        'light-outline-variant': '#C3C6CE',
+        'light-inverse-surface': '#102B46',
+        'light-inverse-on-surface': '#FFFFFF',
+        'dark-primary': '#B0C8EB',
+        'dark-on-primary': '#102B46',
+        'dark-primary-container': '#18324D',
+        'dark-on-primary-container': '#D2E4FF',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D8780F',
+        'dark-on-secondary-container': '#2A2A2A',
+        'dark-tertiary': '#94ADCE',
+        'dark-on-tertiary': '#001D36',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#0E141B',
+        'dark-on-background': '#DDE3ED',
+        'dark-surface': '#0E141B',
+        'dark-surface-dim': '#090F16',
+        'dark-surface-container-lowest': '#090F16',
+        'dark-surface-container-low': '#161C24',
+        'dark-surface-container': '#1A2028',
+        'dark-surface-container-high': '#252B33',
+        'dark-on-surface': '#DDE3ED',
+        'dark-on-surface-variant': '#C3C6CE',
+        'dark-outline': '#8D9198',
+        'dark-outline-variant': '#43474D',
+        'dark-inverse-surface': '#F4F6F8',
+        'dark-inverse-on-surface': '#102B46',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Work Sans"', 'sans-serif'],
+        'headline': ['"Work Sans"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Source+Code+Pro:wght@600&amp;family=Work+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Contact Utility Bar -->
+    <div class="bg-light-primary text-light-on-primary border-b border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[16px] text-industrial-orange" aria-hidden="true">location_on</span>
+          <span class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Dhaka, Bangladesh — Industrial &amp; Commercial Power Division</span>
+        </div>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="tel:+8801700000000" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-primary hover:text-industrial-orange transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+            <span class="tabular-nums" data-design-text-token="label-sm">+880 1700-000000</span>
+          </a>
+          <a href="#quote-form" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-industrial-orange hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-sm">WhatsApp Support</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- A. Sticky Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-light-surface border-b border-light-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-gutter-md shrink-0">
+          <div class="w-10 h-10 rounded-sm bg-light-primary flex items-center justify-center shrink-0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M13 2L4 14H11L10 22L20 10H13L13 2Z" fill="#F28C28"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-primary tracking-tight leading-none" data-design-text-token="title-md">SUPTI POWER</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant tracking-wider uppercase mt-0.5" data-design-text-token="label-sm">ENGINEERING</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#top" class="font-label text-label-lg text-light-primary border-b-2 border-industrial-orange pb-1" data-design-text-token="label-lg">Home</a>
+          <a href="#about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">About</a>
+          <a href="#products" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Products</a>
+          <a href="#services" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Services</a>
+          <a href="#industries" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Projects</a>
+          <a href="#quote-form" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-gutter-md">
+          <a href="#quote-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-6 py-3 rounded-sm bg-industrial-orange text-on-industrial-orange font-label text-label-lg hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg">Request a Quote</span>
+          </a>
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-light-outline-variant bg-light-surface text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface px-gutter-md py-gutter-md">
+        <nav class="flex flex-col gap-gutter-sm" aria-label="Mobile Navigation">
+          <a href="#top" class="px-3 py-2 rounded-sm bg-light-surface-container-low font-label text-label-lg text-light-primary">Home</a>
+          <a href="#about" class="px-3 py-2 rounded-sm font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low">About</a>
+          <a href="#products" class="px-3 py-2 rounded-sm font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low">Products</a>
+          <a href="#services" class="px-3 py-2 rounded-sm font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low">Services</a>
+          <a href="#industries" class="px-3 py-2 rounded-sm font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low">Projects</a>
+          <a href="#quote-form" class="px-3 py-2 rounded-sm font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low">Contact</a>
+          <a href="#quote-form" class="mt-2 inline-flex items-center justify-center px-6 py-3 rounded-sm bg-industrial-orange text-on-industrial-orange font-label text-label-lg">Request a Quote</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- B. Hero Section -->
+      <section class="relative bg-light-primary overflow-hidden">
+        <div class="absolute inset-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPVaqU0LzZrHQl_EONXaHmxHVKYpX0vG3FnrQTWaeU5QKF1ohggzNQpgDTmEn2-sVcKAH4-qlXhkIaDzLolu3wyPTecP_JzP0sYinMSSYUqCDPJf6dyMFcApPYt2hrftcsbc51KLIRL52DJHgtXwgU5JySOKXY-zQJVoxwcwjDGpVshRWFW3uwK66fAEeGHJpirRVR2kz0VOOIizEy1rRPf-TQX1tNcvZA1-f58ja5TYVJ6tn56ar1WQ" alt="Industrial diesel generator inside a modern commercial power room" class="w-full h-full object-cover object-center" data-stitch-original-src="b4d3b93223a386ae===../../images/hero_generator.jpg">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-primary via-light-primary/90 to-light-primary/50"></div>
+        </div>
+        <div class="relative max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-20 lg:py-28">
+          <div class="max-w-2xl flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start px-3 py-1.5 rounded-sm bg-light-primary-container border border-light-tertiary">
+              <span class="w-2 h-2 rounded-full bg-industrial-orange"></span>
+              <span class="font-label text-label-sm text-light-on-primary-container uppercase tracking-wider" data-design-text-token="label-sm">Dhaka &amp; Nationwide Industrial Power</span>
+            </div>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-primary text-balance">Powering Your Business with Reliable Energy Solutions</h1>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary-container text-pretty max-w-prose">Complete generator solutions for industries, commercial buildings, hospitals and businesses across Bangladesh.</p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+              <a href="#quote-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-6 py-3 rounded-sm bg-industrial-orange text-on-industrial-orange font-label text-label-lg hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary">
+                <span data-design-text-token="label-lg">Request a Quote</span>
+              </a>
+              <a href="#services" data-component-id="button-outline" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center px-6 py-3 rounded-sm border border-light-on-primary-container bg-light-primary/60 text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-industrial-orange">
+                <span data-design-text-token="label-lg">Explore Our Services</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- C. Company Introduction -->
+      <section id="about" class="bg-light-surface py-16 lg:py-20 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Supti Power Engineering</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary text-balance" data-design-text-token="headline-lg">Your Trusted Partner for Power Solutions</h2>
+            </div>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+              Based in Dhaka, Bangladesh, SUPTI POWER ENGINEERING delivers dependable diesel power generation systems for mission-critical facilities. From load assessment and equipment supply to turnkey installation and long-term maintenance, our engineering team keeps your operations running without interruption.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-2">
+              <div class="flex items-center gap-gutter-sm p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+                <span class="material-symbols-outlined text-[20px] text-industrial-orange shrink-0" aria-hidden="true">check_circle</span>
+                <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Generator Sales &amp; Supply</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+                <span class="material-symbols-outlined text-[20px] text-industrial-orange shrink-0" aria-hidden="true">check_circle</span>
+                <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Installation &amp; Commissioning</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+                <span class="material-symbols-outlined text-[20px] text-industrial-orange shrink-0" aria-hidden="true">check_circle</span>
+                <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Maintenance &amp; Repair</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+                <span class="material-symbols-outlined text-[20px] text-industrial-orange shrink-0" aria-hidden="true">check_circle</span>
+                <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Generator Rental Solutions</span>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="rounded overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEbrG0KY723y3uwDKAcjKNupmL-1zKF6XssrsQOYEbU5mu18ycpKmIcB7Z1CWvxaqJ67orRRsMX5TS38NknpLjSDPPflIB3HTHNmAv8kOHtoafOe0pLeUDVaFufCtNhMdRz33Q-jCde3K3qoVznO5swSLpZOto68Vlnn8haN8uMQGdaZJRBcGf7-Z5p77qsEHV8-UVcKWgQN2K9hZ8HktTZH5p8fj4iFW-3srdy2sAKfuWz9b7n4oTMWdwOpR_2g9X" alt="Field engineers inspecting an industrial diesel generator control panel" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="79363ae444b00987===../../images/company_intro_facility.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- D. Our Services (6 Service Cards) -->
+      <section id="services" class="bg-light-surface-container-low py-16 lg:py-20 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">End-to-End Capabilities</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary text-balance" data-design-text-token="headline-lg">Our Engineering Services</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+              Comprehensive lifecycle support for commercial and industrial backup power systems across Bangladesh.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Service 1 -->
+            <a href="#quote-form" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:border-light-primary transition-colors duration-state-change ease-state-change h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-12 h-12 rounded-sm bg-light-surface-container-low flex items-center justify-center text-light-primary">
+                  <span class="material-symbols-outlined text-[24px]" aria-hidden="true">bolt</span>
+                </div>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Generator Sales &amp; Supply</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">New open-skid and acoustic-canopy diesel generator sets sized from 5 kVA to 1000+ kVA for prime and standby duty.</p>
+              </div>
+              <div class="flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                <span data-design-text-token="label-lg">Learn More</span>
+                <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform duration-state-change" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- Service 2 -->
+            <a href="#quote-form" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:border-light-primary transition-colors duration-state-change ease-state-change h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-12 h-12 rounded-sm bg-light-surface-container-low flex items-center justify-center text-light-primary">
+                  <span class="material-symbols-outlined text-[24px]" aria-hidden="true">local_shipping</span>
+                </div>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Generator Rental</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Flexible short-term and long-term diesel generator hire for construction sites, seasonal loads, and emergency backup.</p>
+              </div>
+              <div class="flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                <span data-design-text-token="label-lg">Learn More</span>
+                <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform duration-state-change" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- Service 3 -->
+            <a href="#quote-form" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:border-light-primary transition-colors duration-state-change ease-state-change h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-12 h-12 rounded-sm bg-light-surface-container-low flex items-center justify-center text-light-primary">
+                  <span class="material-symbols-outlined text-[24px]" aria-hidden="true">precision_manufacturing</span>
+                </div>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Installation &amp; Commissioning</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Complete plinth civil coordination, exhaust ducting, ATS panel wiring, synchronization, and load-bank commissioning.</p>
+              </div>
+              <div class="flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                <span data-design-text-token="label-lg">Learn More</span>
+                <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform duration-state-change" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- Service 4 -->
+            <a href="#quote-form" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:border-light-primary transition-colors duration-state-change ease-state-change h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-12 h-12 rounded-sm bg-light-surface-container-low flex items-center justify-center text-light-primary">
+                  <span class="material-symbols-outlined text-[24px]" aria-hidden="true">build</span>
+                </div>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Generator Servicing &amp; Repair</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Rapid fault diagnostics, engine overhauling, alternator rewinding, and preventive oil/filter servicing by field technicians.</p>
+              </div>
+              <div class="flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                <span data-design-text-token="label-lg">Learn More</span>
+                <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform duration-state-change" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- Service 5 -->
+            <a href="#quote-form" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:border-light-primary transition-colors duration-state-change ease-state-change h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-12 h-12 rounded-sm bg-light-surface-container-low flex items-center justify-center text-light-primary">
+                  <span class="material-symbols-outlined text-[24px]" aria-hidden="true">inventory_2</span>
+                </div>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Spare Parts Supply</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Genuine-grade fuel filters, oil filters, AVR modules, deep-sea controllers, sensors, and starter components.</p>
+              </div>
+              <div class="flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                <span data-design-text-token="label-lg">Learn More</span>
+                <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform duration-state-change" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- Service 6 -->
+            <a href="#quote-form" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:border-light-primary transition-colors duration-state-change ease-state-change h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-12 h-12 rounded-sm bg-light-surface-container-low flex items-center justify-center text-light-primary">
+                  <span class="material-symbols-outlined text-[24px]" aria-hidden="true">verified_user</span>
+                </div>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Annual Maintenance Contract (AMC)</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Scheduled monthly inspections, priority emergency call-outs, and detailed health logs to maximize uptime.</p>
+              </div>
+              <div class="flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                <span data-design-text-token="label-lg">Learn More</span>
+                <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform duration-state-change" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- E. Generator Product Catalogue (6 Capacity Categories) -->
+      <section id="products" class="bg-light-surface py-16 lg:py-20 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Generator Product Catalogue</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary text-balance" data-design-text-token="headline-lg">Diesel Generator Capacity Ranges</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+              Illustrative capacity categories for 50Hz standby and prime power applications. Request a technical datasheet and formal quotation for your exact load.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- 5-20 kVA -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded overflow-hidden flex flex-col h-full">
+              <div class="bg-light-surface-container-low border-b border-light-outline-variant relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC2npvEEiQOKItIicl8fNBwTzdE2Rfl4nVqxrTLnEbFUikGsgMf8wwwe5xnyfH6mXgGjYTsInRIx8RnuZuc3Uw9LdQyKIrrNhk0CHtYI0VK12MPtj7hbqY93RyItaM7FIVdL-t8RG-lSOuqOAj309X86KzaHnuH106FLTg8MsDA3C1SiSpl0__l2FPW_6nizlgpOP8jrhlkKJ5kTPu138YAVoVh63pqMJguaOXu2n9DBGDtq6JyTtA-CHQb" alt="Compact 5 to 20 kVA soundproof diesel generator" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="c06d166bfab1528d===../../images/gen_small_canopy.jpg">
+                <span class="absolute top-3 left-3 font-mono text-mono-md px-3 py-1 rounded-sm bg-light-primary text-light-on-primary tabular-nums" data-design-text-token="mono-md">5–20 kVA</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Compact Commercial</span>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Light Duty &amp; Office Standby</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Single or 3-phase 50Hz sound-attenuated canopy units ideal for retail outlets, clinics, and branch offices.</p>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <a href="#quote-form" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-sm bg-industrial-orange text-on-industrial-orange font-label text-label-lg hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Get a Quote</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 25-60 kVA -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded overflow-hidden flex flex-col h-full">
+              <div class="bg-light-surface-container-low border-b border-light-outline-variant relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC2npvEEiQOKItIicl8fNBwTzdE2Rfl4nVqxrTLnEbFUikGsgMf8wwwe5xnyfH6mXgGjYTsInRIx8RnuZuc3Uw9LdQyKIrrNhk0CHtYI0VK12MPtj7hbqY93RyItaM7FIVdL-t8RG-lSOuqOAj309X86KzaHnuH106FLTg8MsDA3C1SiSpl0__l2FPW_6nizlgpOP8jrhlkKJ5kTPu138YAVoVh63pqMJguaOXu2n9DBGDtq6JyTtA-CHQb" alt="25 to 60 kVA commercial diesel generator" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="c06d166bfab1528d===../../images/gen_small_canopy.jpg">
+                <span class="absolute top-3 left-3 font-mono text-mono-md px-3 py-1 rounded-sm bg-light-primary text-light-on-primary tabular-nums" data-design-text-token="mono-md">25–60 kVA</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Small Business &amp; Telecom</span>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Continuous Commercial</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Fuel-efficient 4-cylinder diesel sets with digital AMF/ATS compatibility for commercial floors and warehouses.</p>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <a href="#quote-form" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-sm bg-industrial-orange text-on-industrial-orange font-label text-label-lg hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Get a Quote</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 80-150 kVA -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded overflow-hidden flex flex-col h-full">
+              <div class="bg-light-surface-container-low border-b border-light-outline-variant relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDnvrxluSznrLeM-gRC7R3eZbGmzvpmwEsTfDfiruLnBORl_nYo0DfpAjIu53UkL2HKyC7IxR-Lk1u7FfzvXjMgCvp0xyfFs_CnsnK4O4rKyEidiF2ibePiXbu3wcWYzY0EfPGyVBC7vDkrQjtCZ-nQudhycP5ewMSKrjt3cIraOliOr_7dZjsulA3GFwo_8qXRkXEZZM3lwME0kVCEW7mAUij0ZKr3rjHGc4SO3aN1AIuXPcf5S9RLgjl4fA" alt="80 to 150 kVA acoustic enclosure diesel generator" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="7ec7a5b31d0554d5===../../images/gen_medium_canopy.jpg">
+                <span class="absolute top-3 left-3 font-mono text-mono-md px-3 py-1 rounded-sm bg-light-primary text-light-on-primary tabular-nums" data-design-text-token="mono-md">80–150 kVA</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Mid-Size Commercial</span>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Healthcare &amp; Building Backup</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">3-phase 400V/230V 50Hz acoustic-enclosure generators built for diagnostic centers, hotels, and mid-rise buildings.</p>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <a href="#quote-form" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-sm bg-industrial-orange text-on-industrial-orange font-label text-label-lg hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Get a Quote</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 200-500 kVA -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded overflow-hidden flex flex-col h-full">
+              <div class="bg-light-surface-container-low border-b border-light-outline-variant relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDnvrxluSznrLeM-gRC7R3eZbGmzvpmwEsTfDfiruLnBORl_nYo0DfpAjIu53UkL2HKyC7IxR-Lk1u7FfzvXjMgCvp0xyfFs_CnsnK4O4rKyEidiF2ibePiXbu3wcWYzY0EfPGyVBC7vDkrQjtCZ-nQudhycP5ewMSKrjt3cIraOliOr_7dZjsulA3GFwo_8qXRkXEZZM3lwME0kVCEW7mAUij0ZKr3rjHGc4SO3aN1AIuXPcf5S9RLgjl4fA" alt="200 to 500 kVA heavy commercial diesel generator" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="7ec7a5b31d0554d5===../../images/gen_medium_canopy.jpg">
+                <span class="absolute top-3 left-3 font-mono text-mono-md px-3 py-1 rounded-sm bg-light-primary text-light-on-primary tabular-nums" data-design-text-token="mono-md">200–500 kVA</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Industrial Prime &amp; Standby</span>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Factory &amp; Tower Power</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Heavy-duty 6-cylinder turbocharged diesel sets engineered for garment factories, cold storage, and shopping complexes.</p>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <a href="#quote-form" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-sm bg-industrial-orange text-on-industrial-orange font-label text-label-lg hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Get a Quote</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 500-1000 kVA -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded overflow-hidden flex flex-col h-full">
+              <div class="bg-light-surface-container-low border-b border-light-outline-variant relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAAUdysRlfQ9ytOUW1fnRMza07vGaIfQi92mvaHu2cGS2_vfkFeampZ3paAxbxABrlglA_eEbri8aoG0Mh2YwXpvd1vbkxsCf3OW011jBSJJzXKCM5Yk9znVZifhqJMqgEDIRXStBHgdiuEGlf5Fdjt0M5zQaLpvEWSfoYKH4wec7VcvkRYJYXZd5-EPQE1HjjCp05WQk3ZmSxczq8moB8J9WVRETkF1rZMz1fBOPkQtNSNvsx-dgJHsD03GUFUzQ" alt="500 to 1000 kVA containerized industrial diesel generator" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="0ad35b2b06a655eb===../../images/gen_heavy_industrial.jpg">
+                <span class="absolute top-3 left-3 font-mono text-mono-md px-3 py-1 rounded-sm bg-light-primary text-light-on-primary tabular-nums" data-design-text-token="mono-md">500–1000 kVA</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Heavy Manufacturing</span>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">High-Load Plant Systems</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">High-output industrial engines with brushless alternators and synchronization readiness for multi-shift plants.</p>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <a href="#quote-form" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-sm bg-industrial-orange text-on-industrial-orange font-label text-label-lg hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Get a Quote</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 1000+ kVA -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded overflow-hidden flex flex-col h-full">
+              <div class="bg-light-surface-container-low border-b border-light-outline-variant relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAAUdysRlfQ9ytOUW1fnRMza07vGaIfQi92mvaHu2cGS2_vfkFeampZ3paAxbxABrlglA_eEbri8aoG0Mh2YwXpvd1vbkxsCf3OW011jBSJJzXKCM5Yk9znVZifhqJMqgEDIRXStBHgdiuEGlf5Fdjt0M5zQaLpvEWSfoYKH4wec7VcvkRYJYXZd5-EPQE1HjjCp05WQk3ZmSxczq8moB8J9WVRETkF1rZMz1fBOPkQtNSNvsx-dgJHsD03GUFUzQ" alt="1000 plus kVA mega-facility industrial diesel generator" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="0ad35b2b06a655eb===../../images/gen_heavy_industrial.jpg">
+                <span class="absolute top-3 left-3 font-mono text-mono-md px-3 py-1 rounded-sm bg-light-primary text-light-on-primary tabular-nums" data-design-text-token="mono-md">1000+ kVA</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Utility &amp; Mega-Facility</span>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Parallel &amp; Captive Power</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Containerized or open-frame high-voltage and LV synchronized power plants for industrial parks and large hospitals.</p>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <a href="#quote-form" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-sm bg-industrial-orange text-on-industrial-orange font-label text-label-lg hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Get a Quote</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- F. Why Choose Us -->
+      <section class="bg-light-primary text-light-on-primary py-16 lg:py-20">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-sm text-industrial-orange uppercase tracking-wider" data-design-text-token="label-sm">Engineering Discipline</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-primary text-balance" data-design-text-token="headline-lg">Why Businesses Choose Supti Power Engineering</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+            <div class="p-gutter-lg rounded bg-light-primary-container border border-light-tertiary flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-[24px] text-industrial-orange shrink-0" aria-hidden="true">support_agent</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">Professional Technical Support</h3>
+                <p class="font-body text-body-md text-light-on-primary-container text-pretty" data-design-text-token="body-md">Dedicated engineering guidance from load sizing through commissioning.</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-lg rounded bg-light-primary-container border border-light-tertiary flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-[24px] text-industrial-orange shrink-0" aria-hidden="true">verified</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">Quality Generator Solutions</h3>
+                <p class="font-body text-body-md text-light-on-primary-container text-pretty" data-design-text-token="body-md">Dependable diesel generating sets built for continuous industrial duty.</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-lg rounded bg-light-primary-container border border-light-tertiary flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-[24px] text-industrial-orange shrink-0" aria-hidden="true">engineering</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">Reliable Maintenance Services</h3>
+                <p class="font-body text-body-md text-light-on-primary-container text-pretty" data-design-text-token="body-md">Structured preventive servicing and rapid breakdown response across Bangladesh.</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-lg rounded bg-light-primary-container border border-light-tertiary flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-[24px] text-industrial-orange shrink-0" aria-hidden="true">groups</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">Experienced Service Team</h3>
+                <p class="font-body text-body-md text-light-on-primary-container text-pretty" data-design-text-token="body-md">Qualified electrical and mechanical field specialists for complex installations.</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-lg rounded bg-light-primary-container border border-light-tertiary flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-[24px] text-industrial-orange shrink-0" aria-hidden="true">tune</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">Customized Power Solutions</h3>
+                <p class="font-body text-body-md text-light-on-primary-container text-pretty" data-design-text-token="body-md">Tailored ATS panels, synchronization, acoustic enclosures, and fuel systems.</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-lg rounded bg-light-primary-container border border-light-tertiary flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-[24px] text-industrial-orange shrink-0" aria-hidden="true">handshake</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">Customer-Focused Support</h3>
+                <p class="font-body text-body-md text-light-on-primary-container text-pretty" data-design-text-token="body-md">Transparent quotations, clear timelines, and responsive post-installation care.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- G. Industries We Serve -->
+      <section id="industries" class="bg-light-surface-container-low py-16 lg:py-20 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Sectors Supported</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary text-balance" data-design-text-token="headline-lg">Industries We Serve Across Bangladesh</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+            <div class="bg-light-surface border border-light-outline-variant rounded overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAt3vK3P4Ep_nn7M0IoooBLyRXBZOOhdnVlpmvBJcsX51VUopUGDcHUon9ZbU2UDAENefB41SFkEN2_qJdcK_FcvwvtadbkTN2EvyLVbPyK7KNFw5YrNse9Px9LmZnJCHA91QI4IyOtIFZIuy6Jt3pAn0lz9ik0MRmo_E0wGBV5FL4Wo7SoqXVzRS2PMgoU4xh8LjOq_-gXZuq_sV7sX2SLyaw2RDq9TOadzapuTjT6SnKvS90o9EMrIu9gBtePrGUU" alt="Manufacturing and garments factory floor" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="69cb985afeac538f===../../images/industry_manufacturing.jpg">
+              <div class="p-gutter-lg flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-industrial-orange" aria-hidden="true">factory</span>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Manufacturing &amp; Garments</h3>
+              </div>
+            </div>
+
+            <div class="bg-light-surface border border-light-outline-variant rounded overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDaPFfIaA5qa1ohLfhxgYV2lHGPFWAvOLwi2n1kFLF63eC53-_WB0-uyWhMO9mWrQIxi6xGlzrm8ZOHAy2Hc4HqpP8Ixkg6GF847GCKuw1tfPkA5CqDde3AtTdSYnLLTAn8ZFHcVtRYrnFT2DCQcA_AYE-kcm66XhteGhXpDqMla3Drg4M5Nwi0lW8_u05wPHJD1QEAHtogdhJss9MdZHLlsmODKFUAVKgXpCKPB6zzHeoqGMTU-JpB7ttJ9BcX" alt="Modern hospital and healthcare facility" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="fc0e7d40faa39746===../../images/industry_healthcare.jpg">
+              <div class="p-gutter-lg flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-industrial-orange" aria-hidden="true">local_hospital</span>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Hospitals &amp; Healthcare</h3>
+              </div>
+            </div>
+
+            <div class="bg-light-surface border border-light-outline-variant rounded overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBKJ5NM7zx5a76r_iEyk_QBcm4Y18DHlSRWejqeMw5Z8kpQtsi0x1vt4aRuFPjobKgYwl_jZs4Rm8afCuBWQ8VgGiZDwdLLdExKu1wXbW9kFKrLZEGvhDqPENRBmyhcy-LoQrsDnbTbIvNPGtjcC0B2GVhxH45aMkW4VJtxLPFv3Hx9PsuLCXshmhta_BQiiqssRUssF116x8H-fPPbKb_-qHhuuokiGA5mWR0HiBSVzMxW8JF8Yr5G4YSN5wV" alt="Modern commercial office building" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="7749855a7ad18bfc===../../images/industry_commercial.jpg">
+              <div class="p-gutter-lg flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-industrial-orange" aria-hidden="true">apartment</span>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Commercial Buildings</h3>
+              </div>
+            </div>
+
+            <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-lg flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-sm bg-light-surface-container-low flex items-center justify-center text-light-primary shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">storefront</span>
+              </div>
+              <div>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Shopping Malls</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Uninterrupted HVAC, escalators, and retail lighting.</p>
+              </div>
+            </div>
+
+            <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-lg flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-sm bg-light-surface-container-low flex items-center justify-center text-light-primary shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">construction</span>
+              </div>
+              <div>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Construction Projects</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Rugged rental and prime power for active job sites.</p>
+              </div>
+            </div>
+
+            <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-lg flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-sm bg-light-surface-container-low flex items-center justify-center text-light-primary shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">business_center</span>
+              </div>
+              <div>
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Offices &amp; Corporate Facilities</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Quiet, AMF-automated backup for IT and enterprise hubs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- H. Our Work Process -->
+      <section class="bg-light-surface py-16 lg:py-20 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">How We Deliver</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary text-balance" data-design-text-token="headline-lg">Our Work Process</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <div class="p-gutter-lg rounded bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-md">
+              <span class="font-mono text-mono-md px-2.5 py-1 rounded-sm bg-light-primary text-industrial-orange tabular-nums shrink-0" data-design-text-token="mono-md">01</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Understand Your Power Requirements</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Site survey, connected load audit, starting current analysis, and acoustic constraints.</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-lg rounded bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-md">
+              <span class="font-mono text-mono-md px-2.5 py-1 rounded-sm bg-light-primary text-industrial-orange tabular-nums shrink-0" data-design-text-token="mono-md">02</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Recommend the Right Solution</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Clear kVA sizing proposal, fuel efficiency comparison, and transparent project quotation.</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-lg rounded bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-md">
+              <span class="font-mono text-mono-md px-2.5 py-1 rounded-sm bg-light-primary text-industrial-orange tabular-nums shrink-0" data-design-text-token="mono-md">03</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Installation &amp; Commissioning</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Rigging, exhaust and ventilation setup, ATS integration, and full load testing.</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-lg rounded bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-md">
+              <span class="font-mono text-mono-md px-2.5 py-1 rounded-sm bg-light-primary text-industrial-orange tabular-nums shrink-0" data-design-text-token="mono-md">04</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Ongoing Maintenance &amp; Support</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Scheduled preventive servicing, genuine spare parts, and rapid field support.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- I. Strong Call-to-Action & Quotation Request Form -->
+      <section id="quote-form" class="bg-light-surface-container-low py-16 lg:py-20">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Left CTA Column -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Direct Engineering Desk</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary text-balance" data-design-text-token="headline-lg">Need a Reliable Power Solution for Your Business?</h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">Talk to our team for generator sales, rental, installation and maintenance services.</p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="#quotation-fields" class="inline-flex items-center justify-center px-6 py-3 rounded-sm bg-industrial-orange text-on-industrial-orange font-label text-label-lg hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Request a Quote</span>
+              </a>
+              <a href="tel:+8801700000000" class="inline-flex items-center justify-center px-6 py-3 rounded-sm border border-light-primary bg-light-surface text-light-primary font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Contact Our Team</span>
+              </a>
+            </div>
+
+            <div class="p-gutter-lg rounded bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-[20px] text-industrial-orange mt-0.5" aria-hidden="true">call</span>
+                <div>
+                  <p class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Sales &amp; Service Hotline</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">+880 1700-000000 (Placeholder)</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-[20px] text-industrial-orange mt-0.5" aria-hidden="true">mail</span>
+                <div>
+                  <p class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Corporate Email</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">info@suptipower-bd.com (Placeholder)</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-[20px] text-industrial-orange mt-0.5" aria-hidden="true">location_on</span>
+                <div>
+                  <p class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Head Office</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Commercial Area, Dhaka, Bangladesh (Address Placeholder)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Quotation Form -->
+          <div id="quotation-fields" class="lg:col-span-7 bg-light-surface border border-light-outline-variant rounded p-gutter-lg lg:p-gutter-xl">
+            <h3 class="font-headline text-headline-md text-light-primary mb-2" data-design-text-token="headline-md">Request a Project Quotation</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant mb-6" data-design-text-token="body-md">Share your site requirements and required capacity. Our engineers will respond with a tailored proposal.</p>
+
+            <form class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md" onsubmit="event.preventDefault(); document.getElementById(&#39;quote-confirm&#39;).classList.remove(&#39;hidden&#39;);">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Full Name</span>
+                <input type="text" required placeholder="Your full name" class="w-full rounded-sm border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Company Name</span>
+                <input type="text" required placeholder="Company or organization" class="w-full rounded-sm border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Phone Number</span>
+                <input type="tel" required inputmode="tel" placeholder="+880 1XXX-XXXXXX" class="w-full rounded-sm border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Email Address</span>
+                <input type="email" required inputmode="email" placeholder="name@company.com" class="w-full rounded-sm border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Business Location</span>
+                <input type="text" placeholder="e.g., Gazipur, Dhaka, Chattogram" class="w-full rounded-sm border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Generator Capacity Required</span>
+                <select class="w-full rounded-sm border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                  <option value>Select kVA range</option>
+                  <option value="5-20">5–20 kVA</option>
+                  <option value="25-60">25–60 kVA</option>
+                  <option value="80-150">80–150 kVA</option>
+                  <option value="200-500">200–500 kVA</option>
+                  <option value="500-1000">500–1000 kVA</option>
+                  <option value="1000+">1000+ kVA</option>
+                </select>
+              </label>
+
+              <label class="md:col-span-2 flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Service Required</span>
+                <select class="w-full rounded-sm border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                  <option value>Select service type</option>
+                  <option value="purchase">Generator Purchase</option>
+                  <option value="rental">Generator Rental</option>
+                  <option value="installation">Installation</option>
+                  <option value="repair">Repair &amp; Servicing</option>
+                  <option value="amc">Maintenance Contract</option>
+                  <option value="parts">Spare Parts</option>
+                </select>
+              </label>
+
+              <label class="md:col-span-2 flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Project Details / Message</span>
+                <textarea rows="3" placeholder="Tell us about your site load, installation timeline, or servicing needs..." class="w-full rounded-sm border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none"></textarea>
+              </label>
+
+              <div class="md:col-span-2 flex flex-wrap items-center justify-between gap-gutter-md pt-2">
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-6 py-3 rounded-sm bg-industrial-orange text-on-industrial-orange font-label text-label-lg hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Submit Request</span>
+                </button>
+                <span id="quote-confirm" class="hidden font-label text-label-lg text-success" data-design-text-token="label-lg">Quotation request received. Our engineering team will contact you shortly.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- J. Footer -->
+    <footer class="bg-light-primary text-light-on-primary pt-16 pb-24">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-12 border-b border-light-primary-container">
+          <!-- Brand Column -->
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-9 h-9 rounded-sm bg-light-primary-container flex items-center justify-center shrink-0">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M13 2L4 14H11L10 22L20 10H13L13 2Z" fill="#F28C28"></path>
+                </svg>
+              </div>
+              <div>
+                <p class="font-headline text-title-md text-light-on-primary leading-none" data-design-text-token="title-md">SUPTI POWER ENGINEERING</p>
+              </div>
+            </div>
+            <p class="font-label text-label-sm text-industrial-orange uppercase tracking-wider" data-design-text-token="label-sm">Reliable Power. Reliable Performance.</p>
+            <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">
+              Industrial and commercial diesel generator sales, rental, installation, and maintenance solutions across Bangladesh.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h4 class="font-headline text-title-md text-light-on-primary mb-2" data-design-text-token="title-md">Quick Links</h4>
+            <a href="#top" class="font-body text-body-md text-light-on-primary-container hover:text-industrial-orange">Home</a>
+            <a href="#about" class="font-body text-body-md text-light-on-primary-container hover:text-industrial-orange">About Us</a>
+            <a href="#products" class="font-body text-body-md text-light-on-primary-container hover:text-industrial-orange">Generator Catalogue</a>
+            <a href="#industries" class="font-body text-body-md text-light-on-primary-container hover:text-industrial-orange">Industries &amp; Projects</a>
+            <a href="#quote-form" class="font-body text-body-md text-light-on-primary-container hover:text-industrial-orange">Contact &amp; Quote</a>
+          </div>
+
+          <!-- Services -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h4 class="font-headline text-title-md text-light-on-primary mb-2" data-design-text-token="title-md">Products &amp; Services</h4>
+            <a href="#services" class="font-body text-body-md text-light-on-primary-container hover:text-industrial-orange">Generator Sales &amp; Supply</a>
+            <a href="#services" class="font-body text-body-md text-light-on-primary-container hover:text-industrial-orange">Generator Rental</a>
+            <a href="#services" class="font-body text-body-md text-light-on-primary-container hover:text-industrial-orange">Installation &amp; Commissioning</a>
+            <a href="#services" class="font-body text-body-md text-light-on-primary-container hover:text-industrial-orange">Servicing &amp; Spare Parts</a>
+            <a href="#services" class="font-body text-body-md text-light-on-primary-container hover:text-industrial-orange">Annual Maintenance (AMC)</a>
+          </div>
+
+          <!-- Contact & Social -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h4 class="font-headline text-title-md text-light-on-primary mb-2" data-design-text-token="title-md">Contact Us</h4>
+            <p class="font-body text-body-md text-light-on-primary-container">Dhaka, Bangladesh (Location Placeholder)</p>
+            <p class="font-body text-body-md text-light-on-primary-container tabular-nums">+880 1700-000000</p>
+            <p class="font-body text-body-md text-light-on-primary-container">info@suptipower-bd.com</p>
+            <div class="flex items-center gap-gutter-md pt-2">
+              <a href="#quote-form" aria-label="Facebook" class="w-9 h-9 rounded-sm bg-light-primary-container flex items-center justify-center text-light-on-primary hover:bg-industrial-orange hover:text-on-industrial-orange transition-colors duration-state-change">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"></path></svg>
+              </a>
+              <a href="#quote-form" aria-label="LinkedIn" class="w-9 h-9 rounded-sm bg-light-primary-container flex items-center justify-center text-light-on-primary hover:bg-industrial-orange hover:text-on-industrial-orange transition-colors duration-state-change">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p class="font-body text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">© 2026 SUPTI POWER ENGINEERING. All rights reserved.</p>
+          <p class="font-body text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Dhaka, Bangladesh</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Quick-Contact Buttons -->
+    <div class="fixed bottom-6 right-6 z-40 flex flex-col gap-gutter-sm">
+      <a href="tel:+8801700000000" aria-label="Call Supti Power Engineering" class="inline-flex items-center gap-gutter-xs px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary shadow-md border border-light-primary-container hover:bg-light-primary-container transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px] text-industrial-orange" aria-hidden="true">call</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Call Now</span>
+      </a>
+      <a href="#quote-form" aria-label="WhatsApp Supti Power Engineering" class="inline-flex items-center gap-gutter-xs px-4 py-2.5 rounded-full bg-industrial-orange text-on-industrial-orange shadow-md hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">WhatsApp</span>
+      </a>
+    </div>
+
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-toggle');
+    const mobileNav = document.getElementById('mobile-nav');
+    if (menuBtn && mobileNav) {
+      menuBtn.addEventListener('click', () => {
+        const isHidden = mobileNav.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+    }
+  </script>
+
+
+</body></html>

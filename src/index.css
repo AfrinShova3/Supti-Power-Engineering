@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core Brand & Surface Tokens */
+  --color-deep-navy: #102B46;
+  --color-industrial-orange: #F28C28;
+  --color-on-industrial-orange: #102B46;
+  --color-light-grey: #F4F6F8;
+  --color-dark-charcoal: #252B33;
+  --color-success: #166534;
+  --color-on-success: #FFFFFF;
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+
+  --color-light-primary: #102B46;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #18324D;
+  --color-light-on-primary-container: #D2E4FF;
+  --color-light-secondary: #914D00;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #F28C28;
+  --color-light-on-secondary-container: #102B46;
+  --color-light-tertiary: #304865;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-background: #FFFFFF;
+  --color-light-on-background: #252B33;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-dim: #E3E8F3;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F4F6F8;
+  --color-light-surface-container: #E9EEF9;
+  --color-light-surface-container-high: #DDE3ED;
+  --color-light-on-surface: #252B33;
+  --color-light-on-surface-variant: #43474D;
+  --color-light-outline: #74777E;
+  --color-light-outline-variant: #C3C6CE;
+  --color-light-inverse-surface: #102B46;
+  --color-light-inverse-on-surface: #FFFFFF;
+
+  /* Typography */
+  --font-display: "Work Sans", sans-serif;
+  --font-headline: "Work Sans", sans-serif;
+  --font-title: "Manrope", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Manrope", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  /* Spacing & Gutter Tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 24px;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 84px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
